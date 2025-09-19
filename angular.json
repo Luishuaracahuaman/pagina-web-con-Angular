@@ -22,10 +22,11 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "src/app/app.css"
             ],
             "server": "src/main.server.ts",
-            "outputMode": "server",
+            "outputMode": "static",
             "ssr": {
               "entry": "src/server.ts"
             }
@@ -38,6 +39,7 @@
                   "maximumWarning": "500kB",
                   "maximumError": "1MB"
                 },
+                
                 {
                   "type": "anyComponentStyle",
                   "maximumWarning": "4kB",
@@ -80,11 +82,15 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "src/app/app.css"
             ]
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "89d3eadf-301c-486b-a612-a681c8cfb871"
   }
 }
